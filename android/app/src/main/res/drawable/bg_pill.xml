@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Severity pill badge on the emergency screen. Fill color is a placeholder -
+     EmergencyActivity re-tints it at runtime based on the alert's severity
+     text (same as the dashboard's isHighSeverity logic). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/mutedText" />
+    <corners android:radius="24dp" />
+</shape>

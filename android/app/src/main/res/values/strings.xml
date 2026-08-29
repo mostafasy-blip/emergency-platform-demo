@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App identity -->
+    <string name="app_name">منصة الطوارئ (عرض تجريبي)</string>
+    <string name="app_title">منصة الطوارئ</string>
+    <string name="app_subtitle">نظام الاستجابة والتنبيه المبكر</string>
+
+    <!-- Home screen -->
+    <string name="system_ready">النظام جاهز</string>
+    <string name="low_power_mode">وضع طوارئ منخفض الطاقة</string>
+    <string name="check_alert_button">التحقق من وجود تنبيه</string>
+    <string name="no_active_alert">لا يوجد تنبيه نشط حاليًا</string>
+    <string name="battery_format">البطارية: %1$d%%</string>
+    <string name="battery_percent_format">%1$d%%</string>
+    <string name="battery_caption">نسبة شحن البطارية</string>
+    <string name="battery_unknown">تعذر قراءة نسبة البطارية</string>
+    <string name="device_status_caption">حالة الجهاز</string>
+    <string name="device_registering">جارٍ تسجيل الجهاز…</string>
+    <string name="device_registered">الجهاز مسجَّل</string>
+    <string name="device_not_registered">تعذر تسجيل الجهاز</string>
+    <string name="connection_checking">جارٍ التحقق من الاتصال…</string>
+    <string name="connection_ok">متصل بالخادم</string>
+    <string name="connection_failed">غير متصل بالخادم</string>
+    <string name="retrying_connection">إعادة محاولة الاتصال بالخادم…</string>
+    <string name="auto_check_active">الاستماع للتنبيهات مفعل</string>
+    <string name="auto_alert_caption">ستظهر التنبيهات على هذه الشاشة تلقائيًا أثناء تشغيل التطبيق، دون الحاجة لأي إجراء منك</string>
+    <string name="fallback_caption">إجراء احتياطي يدوي (غير مطلوب عادةً)</string>
+
+    <!-- Emergency screen -->
+    <string name="emergency_header">تنبيه طارئ</string>
+    <string name="hazard_caption">نوع الخطر</string>
+    <string name="instructions_caption">التعليمات</string>
+    <string name="severity_unknown">غير محددة</string>
+    <string name="safe_button">أنا بخير</string>
+    <string name="need_help_button">أحتاج مساعدة</string>
+    <string name="confirmation_safe">تم تسجيل أنك بخير</string>
+    <string name="confirmation_need_help">تم إرسال طلب المساعدة</string>
+    <string name="error_device_not_registered">لم يتم تسجيل الجهاز بعد، عد إلى الشاشة الرئيسية وحاول مجددًا</string>
+
+    <!-- Shared, demo-safe error messages (never a generic "check your network") -->
+    <string name="error_unreachable">تعذر الوصول إلى الخادم</string>
+    <string name="error_server_status">الخادم أعاد خطأ %1$d</string>
+    <string name="error_invalid_response">استجابة الخادم غير صالحة</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Premium government identity: deep navy surfaces + restrained metallic
+      gold accents, shared in spirit with the operator dashboard's palette.
+      Resource NAMES are kept stable from the previous light-theme revision
+      (only the values changed) so every existing layout/Kotlin reference
+      still resolves correctly - see README "Premium UI" section.
+    -->
+
+    <!-- Core status colors (bright enough to read clearly on a dark navy background) -->
+    <color name="statusGreen">#22C55E</color>
+    <color name="errorRed">#E4433A</color>
+    <color name="severityCritical">#7F1D1D</color>
+    <color name="warningOrange">#F59E0B</color>
+
+    <!-- Gold accent (borders, icons, headings, the active nav/segment state) -->
+    <color name="colorGold">#C9A94F</color>
+    <color name="colorGoldBright">#E8CD85</color>
+
+    <!-- Navy surfaces + neutral text -->
+    <color name="severityNeutral">#42557A</color>
+    <color name="backgroundLight">#0A1526</color>
+    <color name="cardBackground">#122036</color>
+    <color name="cardBorder">#26385A</color>
+    <color name="surfaceElevated">#182B47</color>
+    <color name="textPrimary">#F4F6FA</color>
+    <color name="mutedText">#93A5C7</color>
+
+    <!-- Connection/auto-alert indicator dot states -->
+    <color name="dotPending">#5B6B8C</color>
+    <color name="dotOk">#22C55E</color>
+    <color name="dotWarn">#F59E0B</color>
+    <color name="dotBad">#E4433A</color>
+</resources>

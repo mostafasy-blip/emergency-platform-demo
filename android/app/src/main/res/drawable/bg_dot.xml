@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small status dot. Fill color is a placeholder - HomeActivity re-tints it
+     at runtime via (view.background as GradientDrawable).setColor(...). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="@color/mutedText" />
+</shape>

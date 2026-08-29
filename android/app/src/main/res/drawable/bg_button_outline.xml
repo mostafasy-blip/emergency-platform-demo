@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Secondary/fallback button on the home screen: outlined, not filled, so
+     it visually reads as less urgent than the automatic alert flow. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/cardBackground" />
+    <corners android:radius="16dp" />
+    <stroke android:width="2dp" android:color="@color/colorGold" />
+</shape>

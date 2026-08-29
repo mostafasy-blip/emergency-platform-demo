@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Plain platform theme - intentionally NOT Theme.AppCompat.*, since this
+      app extends android.app.Activity, not AppCompatActivity, to avoid any
+      AppCompat theme-mismatch crashes under time pressure. The "Light"
+      parent name is just the platform theme family (its own action bar/
+      dialog chrome) - @color/backgroundLight is the app's actual navy
+      background for the premium redesign, applied here as the window
+      background so there is never a flash of the wrong color on launch.
+    -->
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/backgroundLight</item>
+    </style>
+</resources>
