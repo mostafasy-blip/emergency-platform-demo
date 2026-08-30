@@ -26,7 +26,7 @@ android {
         // for a USB-connected phone: run `adb reverse tcp:3000 tcp:3000` and
         // the phone can reach the backend on the Windows machine as if it
         // were local, with no Wi-Fi/VPN/firewall/IP guessing required.
-        buildConfigField("String", "BACKEND_BASE_URL", "\"http://127.0.0.1:3000\"")
+        buildConfigField("String", "BACKEND_BASE_URL", "\"https://emergency-platform-demo.onrender.com\"")
     }
 
     buildFeatures {
