@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  One row of the "add another" pattern used for chronic conditions and
+  allergies on the account screen: a plain text field plus a small remove
+  affordance. AccountActivity.kt inflates one of these per entry into
+  chronicConditionsContainer / allergiesContainer and joins every non-blank
+  row's text with "، " into the single string the backend still stores
+  (no schema change needed for this - see db.js chronic_conditions/allergies
+  columns, unchanged TEXT columns).
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:layout_marginBottom="10dp">
+
+    <EditText
+        android:id="@+id/dynamicFieldInput"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_input"
+        android:textColorHint="@color/mutedText"
+        android:textColor="@color/textPrimary"
+        android:inputType="text"
+        android:maxLines="1"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp" />
+
+    <TextView
+        android:id="@+id/dynamicFieldRemove"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:text="✕"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/mutedText"
+        android:gravity="center"
+        android:background="@drawable/bg_remove_circle"
+        android:foreground="?android:attr/selectableItemBackgroundBorderless"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="@string/account_remove_row_description" />
+
+</LinearLayout>

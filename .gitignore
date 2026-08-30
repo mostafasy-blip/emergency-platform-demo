@@ -1,0 +1,18 @@
+# Backend
+backend/node_modules/
+# Runtime SQLite database (accounts/battery/medical data) - never ship this file.
+backend/data/
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# OS/editor cruft
+.DS_Store
+*.log

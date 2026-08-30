@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One row inside the blood-type dropdown popup (see Spinner's
+     popupBackground in activity_account.xml for the popup's own dark
+     background). selectableItemBackground gives each row the same tactile
+     press feedback as the rest of the app's now-more-interactive controls. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:background="?android:attr/selectableItemBackground"
+    android:gravity="center_vertical|right"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:textSize="14sp"
+    android:textColor="@color/textPrimary" />

@@ -1,0 +1,16 @@
+{
+  "name": "emergency-platform-fast-demo-backend",
+  "version": "0.1.0",
+  "description": "DISPOSABLE demo-only backend for the emergency platform fast demo. Not production code. Zero runtime dependencies on purpose.",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --no-warnings src/index.js",
+    "start": "node --no-warnings src/index.js",
+    "test": "node --no-warnings --test test/api.test.js test/geo.test.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Spinner's own "closed" box - styled to look exactly like the other
+     account-screen inputs (bg_input), so the blood-type dropdown reads as
+     part of the same form rather than a default system control. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:background="@drawable/bg_input"
+    android:gravity="center_vertical|right"
+    android:paddingStart="14dp"
+    android:paddingEnd="36dp"
+    android:textSize="14sp"
+    android:textColor="@color/textPrimary" />

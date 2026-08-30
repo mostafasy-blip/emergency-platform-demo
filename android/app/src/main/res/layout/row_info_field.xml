@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One label/value row inside HomeActivity's "معلوماتي" (my info) card -
+     inflated once per non-empty field by HomeActivity.addInfoRow(). Mirrors
+     the operator dashboard's own medical-field styling in spirit (gold
+     uppercase label, plain value line) so the same information looks
+     consistent whether a responder sees it on the dashboard or the owner
+     sees it on their own phone. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginBottom="14dp">
+
+    <TextView
+        android:id="@+id/infoFieldLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorGold"
+        android:letterSpacing="0.02" />
+
+    <TextView
+        android:id="@+id/infoFieldValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:textSize="14.5sp"
+        android:textColor="@color/textPrimary"
+        android:lineSpacingExtra="2dp" />
+
+</LinearLayout>

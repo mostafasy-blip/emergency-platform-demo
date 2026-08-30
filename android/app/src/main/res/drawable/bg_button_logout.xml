@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A real, tappable pill button for "تسجيل الخروج" on the Home screen
+     header - previously a bare text link, upgraded per explicit request to
+     read clearly as its own button rather than blend into the status row. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/cardBackground" />
+    <corners android:radius="20dp" />
+    <stroke android:width="1.5dp" android:color="@color/colorGold" />
+</shape>

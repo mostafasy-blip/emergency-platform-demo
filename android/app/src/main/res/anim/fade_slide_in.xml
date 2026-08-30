@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Subtle entrance for the Home screen's content on first load - a gentle
+     fade + rise, not a flashy effect, in keeping with the app's restrained
+     "premium government identity" look. -->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:anim/decelerate_interpolator">
+    <alpha
+        android:fromAlpha="0.0"
+        android:toAlpha="1.0"
+        android:duration="420" />
+    <translate
+        android:fromYDelta="5%"
+        android:toYDelta="0%"
+        android:duration="420" />
+</set>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Primary brand-gold button (account screen's submit action). Kept
+     separate from bg_button_safe/bg_button_need_help on purpose: those two
+     colors (green/red) carry a specific SAFE/NEED_HELP meaning on the
+     emergency screen, and reusing green here would visually suggest
+     "you are safe" on an unrelated account action. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/colorGold" />
+    <corners android:radius="18dp" />
+</shape>

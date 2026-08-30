@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Full-bleed branded launch screen. A single local drawable (no network,
+     no heavy splash-screen library) shown briefly before HomeActivity. The
+     main hero image is left completely untouched - only a small developer
+     credit strip is added at the very bottom, over its own subtle gradient
+     scrim so the gold text stays readable without covering the artwork. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundLight">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null"
+        android:scaleType="centerCrop"
+        android:src="@drawable/splash_hero" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="96dp"
+        android:layout_gravity="bottom"
+        android:background="@drawable/bg_splash_credit_scrim">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center|bottom"
+            android:layout_marginBottom="22dp"
+            android:text="@string/developer_credit"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorGoldBright"
+            android:letterSpacing="0.02" />
+
+    </FrameLayout>
+
+</FrameLayout>

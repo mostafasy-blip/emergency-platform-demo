@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fixed bottom action bar on the emergency screen: a plain top border to
+     separate it from the scrollable content above (no elevation/shadow APIs
+     needed, keeps this a plain shape drawable). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/cardBackground" />
+    <stroke android:width="1dp" android:color="@color/cardBorder" />
+</shape>

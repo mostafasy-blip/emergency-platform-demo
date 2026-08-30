@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Blood type options for the account screen's dropdown (Spinner) - plain
+      android.widget.Spinner, no extra library. "غير محدد" (unspecified) is
+      always the first/default item, since blood type stays an optional
+      field; AccountActivity.kt treats that specific selection as "no value"
+      rather than sending it as a literal string.
+    -->
+    <string-array name="blood_type_options">
+        <item>@string/blood_type_unspecified</item>
+        <item>A+</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+        <item>O+</item>
+        <item>O-</item>
+    </string-array>
+</resources>

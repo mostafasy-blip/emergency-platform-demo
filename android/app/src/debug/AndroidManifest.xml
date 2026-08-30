@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DEBUG-ONLY manifest override. This is merged into the main manifest only
+  for debug builds and allows plain http:// traffic so the phone can reach
+  the disposable demo backend over `adb reverse tcp:3000 tcp:3000` (127.0.0.1)
+  or a plain LAN http:// address. Release builds do NOT get this override.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:usesCleartextTraffic="true" />
+</manifest>

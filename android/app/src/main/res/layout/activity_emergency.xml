@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Buttons are pinned in a fixed bottom bar (outside the ScrollView) rather
+  than at the end of the scrolling content, so they are always reachable
+  one-handed without first scrolling through the alert text - this matters
+  most exactly when someone is in a hurry.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/backgroundLight">
+
+    <!-- ============ Full-width red header ============ -->
+    <!-- Centered, spacious layout: the brand eagle at the very top (so the
+         emergency screen still reads as the same government identity as the
+         rest of the app, not a bare red alert box), then the warning glyph
+         and title, with generous padding for a calmer, more "luxurious"
+         feel even in an urgent moment - matches the explicit request to
+         center the logo and give the header comfortable spacing. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@color/errorRed"
+        android:paddingTop="30dp"
+        android:paddingBottom="30dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp">
+
+        <ImageView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginBottom="14dp"
+            android:contentDescription="@null"
+            android:src="@drawable/brand_eagle" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚠️"
+            android:textSize="40sp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/emergencyHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/emergency_header"
+            android:textColor="@android:color/white"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:background="@color/colorGold" />
+
+    <!-- ============ Scrollable alert content ============ -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layoutDirection="rtl"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/lowPowerBannerEmergency"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/low_power_mode"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:background="@color/warningOrange"
+                android:gravity="center"
+                android:padding="12dp"
+                android:visibility="gone"
+                android:layout_marginBottom="18dp" />
+
+            <TextView
+                android:id="@+id/alertTitleText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/textPrimary"
+                android:layout_marginBottom="14dp" />
+
+            <TextView
+                android:id="@+id/alertSeverityBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:background="@drawable/bg_pill"
+                android:textColor="@android:color/white"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:layout_marginBottom="22dp" />
+
+            <!-- Hazard card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_card"
+                android:padding="18dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🧭"
+                    android:textSize="26sp"
+                    android:layout_marginStart="16dp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/hazard_caption"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorGold" />
+
+                    <TextView
+                        android:id="@+id/alertHazardText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/textPrimary" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Instructions card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="20dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/instructions_caption"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorGold"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/alertInstructionsText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="19sp"
+                    android:textColor="@color/textPrimary"
+                    android:lineSpacingExtra="6dp" />
+            </LinearLayout>
+
+            <!-- Battery: visible but secondary -->
+            <TextView
+                android:id="@+id/batteryTextEmergency"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:textColor="@color/mutedText"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/confirmationText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/statusGreen"
+                android:gravity="center"
+                android:background="@drawable/bg_card"
+                android:padding="18dp"
+                android:layout_marginTop="12dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/emergencyErrorText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/errorRed"
+                android:textSize="14sp"
+                android:gravity="center"
+                android:layout_marginTop="16dp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- ============ Fixed bottom action bar ============ -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layoutDirection="rtl"
+        android:background="@drawable/bg_bottom_bar"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/safeButton"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="@string/safe_button"
+            android:background="@drawable/bg_button_safe"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/needHelpButton"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="@string/need_help_button"
+            android:background="@drawable/bg_button_need_help"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</LinearLayout>
